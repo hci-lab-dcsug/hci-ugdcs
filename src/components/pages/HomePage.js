@@ -95,8 +95,9 @@ function StampedCloth() {
               Language technology for <em>Ghana</em>
             </h1>
             <p className="cloth__sub">
-              We record open speech data in Ghanaian languages, build speech recognition and language models, and
-              study how software can help people change behaviour. Department of Computer Science, University of Ghana.
+              We record open speech data in Ghanaian languages and work on speech recognition and text-to-speech,
+              language models, machine translation and virtual reality. Department of Computer Science, University of
+              Ghana.
             </p>
           </div>
           <div className="cloth__actions">
@@ -144,7 +145,7 @@ function HomePage() {
             <li key={r.title} className="menu__item" data-reveal style={{ "--i": i % 2 }}>
               <Motif className="menu__bar" />
               <div>
-                <p className="menu__name">{r.title}</p>
+                <p className="menu__name">{r.title.replace(/-/g, "\u2011")}</p>
                 <p className="menu__desc">{r.description}</p>
               </div>
             </li>

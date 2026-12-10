@@ -36,7 +36,7 @@ function TeamPage() {
         <h1 data-reveal>The people in the lab</h1>
         <Motif />
         <p className="lead" data-reveal style={{ "--i": 1 }}>
-          {staffs.length} faculty members and {current.length} current researchers in the Department of Computer
+          {staffs.length} faculty members and {current.length} current members in the Department of Computer
           Science, University of Ghana.
         </p>
       </header>
@@ -85,7 +85,7 @@ function TeamPage() {
 
       <section className="people wrap" aria-labelledby="current-h">
         <div className="people__head" data-reveal>
-          <h2 id="current-h">Current researchers</h2>
+          <h2 id="current-h">Current members</h2>
           <span>{current.length} people</span>
         </div>
         <ul className="people__grid">

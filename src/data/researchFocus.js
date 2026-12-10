@@ -1,28 +1,19 @@
+// The lab's four current research areas (updated Dec 2026).
 const researchFocus = [
   {
-    title: "Persuasive technologies",
+    title: "Speech recognition and text-to-speech",
     description:
-      "Software designed to help people change a habit, from exercise to study, and research into which design features make that work.",
+      "Systems that turn speech in Akan, Ewe, Ga, Dagbani and Dagaare into text and text back into speech, including the speech of people with impairments.",
   },
   {
-    title: "Large language models",
+    title: "Language models and RAG",
     description:
-      "Language models that understand and write Ghanaian languages, and the data needed to train them.",
+      "Language models that understand and write Ghanaian languages, and retrieval-augmented generation (RAG) that grounds their answers in a given set of documents.",
   },
   {
-    title: "Speech recognition",
+    title: "Machine translation",
     description:
-      "Speech recognition and synthesis for Akan, Ewe, Ga, Dagbani and Dagaare, including the speech of people with impairments.",
-  },
-  {
-    title: "AI for health",
-    description:
-      "Tools that bring health guidance to people in their own language, such as maternal care for Akan-speaking mothers.",
-  },
-  {
-    title: "Augmented reality",
-    description:
-      "Digital information laid over the physical world, studied as a teaching tool alongside video and classroom learning.",
+      "Translation between English and Ghanaian languages, built on parallel text and speech data the lab collects in Akan, Ewe, Ga, Dagbani and Ikposo.",
   },
   {
     title: "Virtual reality",

@@ -31,7 +31,7 @@ const teamData = {
         "Professor Jamal-Deen is a distinguished scholar whose pioneering research focuses on the intersection of wireless networks and artificial intelligence, particularly in the areas of virtual reality and persuasive technologies. He is recognized for his innovative studies on how these technologies, designed to change attitudes or behaviors, can promote healthier lifestyles, enhance learning outcomes, and encourage sustainable practices. By leveraging immersive virtual environments and intelligent systems, he creates engaging experiences that drive meaningful behavioral changes.",
     },
   ],
-  // Current members (updated Nov 2026). Roles marked "Researcher" are placeholders: confirm each person's title.
+  // Members (updated Dec 2026). Roles marked plain "Researcher" are still placeholders: confirm those titles.
   team: [
     {
       name: "Dr. Akon Ekpezu",
@@ -43,10 +43,9 @@ const teamData = {
     },
     {
       name: "Fiifi Baffoe Payin Winful",
-      title: "Teaching/Research Assistant",
+      title: "Researcher, MPhil Student",
       image: `${process.env.PUBLIC_URL}/team/payin-fiifi-winful.jpg`,
-      expertise:
-        "Automatic Speech Recognition, Virtual Reality, Natural Language Processing, Large Language Models",
+      expertise: "Speech recognition, text-to-speech",
       status: "current",
     },
     {
@@ -57,38 +56,50 @@ const teamData = {
     },
     {
       name: "Funkor Tracy",
-      title: "Researcher",
+      title: "Researcher, MSc Graduate",
       image: `${process.env.PUBLIC_URL}/team/funkor-tracy.jpg`,
       status: "current",
     },
     {
       name: "Jochebed Fafa",
-      title: "Researcher",
+      title: "Teaching Assistant",
       image: `${process.env.PUBLIC_URL}/team/jochebed-fafa.jpg`,
+      expertise: "Large language models, RAG",
+      status: "current",
+    },
+    {
+      name: "John Twasam",
+      title: "Researcher, MSc Graduate",
+      image: `${process.env.PUBLIC_URL}/team/john-twasam.jpg`,
+      expertise: "Speech recognition, text-to-speech",
       status: "current",
     },
     {
       name: "Joshua Kwabla",
-      title: "Researcher",
+      title: "Researcher, PhD Student",
       image: `${process.env.PUBLIC_URL}/team/joshua-kwabla.jpg`,
+      expertise: "Machine translation",
       status: "current",
     },
     {
       name: "Kwabena Nyamekye Mawuli",
-      title: "Researcher",
+      title: "Teaching Assistant",
       image: `${process.env.PUBLIC_URL}/team/kwabena-nyamekye-mawuli.jpg`,
+      expertise: "Speech recognition, text-to-speech",
       status: "current",
     },
     {
       name: "Semanyoh Nissi Kekeli",
-      title: "Researcher",
+      title: "Researcher, MPhil Student",
       image: `${process.env.PUBLIC_URL}/team/semanyoh-nissi-kekeli.jpg`,
+      expertise: "Large language models, RAG",
       status: "current",
     },
     {
       name: "Vincencia Welagamo Jarawura",
-      title: "Researcher",
+      title: "Researcher, MPhil Student",
       image: `${process.env.PUBLIC_URL}/team/vincencia-welagamo-jarawura.jpg`,
+      expertise: "Virtual reality",
       status: "current",
     },
     {

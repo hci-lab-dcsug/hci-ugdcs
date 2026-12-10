@@ -29,8 +29,8 @@ function ContactPage() {
           <Motif className="join__o" />
           <h2>Pick the work you want to do</h2>
           <p>
-            Our projects cover human–computer interaction, persuasive technology, large language models, speech
-            recognition and AI for health, mostly in Ghanaian languages.
+            The lab works in four areas: speech recognition and text-to-speech, language models and RAG, machine
+            translation, and virtual reality, mostly in Ghanaian languages.
           </p>
         </div>
         <div className="join__step" data-reveal style={{ "--i": 2 }}>
